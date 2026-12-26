@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Workshop dashboard | Prakash Auto Center</title>
+<link rel="stylesheet" href="/css/staff.css"><link rel="icon" href="/brand/favicon.svg">
+</head><body class="backoffice">
+<header><div class="shell flex"><a class="logo" href="/"><img src="/brand/logo.svg" alt="Prakash Auto Center"></a><a href="/">View website ↗</a></div></header>
+<main id="dashboard" class="shell">
+<form id="login" hidden><img class="badge" src="/brand/mark.svg" alt="PAC"><small>Staff access</small><h3>Workshop sign-in</h3>
+<fieldset id="credentials"><label>Staff email<input type="email" name="email" autocomplete="username" required></label>
+<label>Password<input name="password" type="password" required autocomplete="current-password"></label></fieldset>
+<fieldset id="verification" hidden disabled><p>Check your email. Your code expires in five minutes.</p><label>Email code<input name="code" autocomplete="one-time-code" inputmode="numeric" pattern="[0-9]{6}" required></label><button type="button" id="restart">Start over</button></fieldset>
+<p class="error" role="alert"></p><button type="submit">Send code ↗</button></form>
+<div id="office" hidden><div class="flex"><small>Prakash Auto Center / Operations</small><button id="logout" class="outline">Sign out</button></div>
+<h1>Work orders<span>.</span></h1><p id="todayStats"></p><div id="metrics"></div>
+<div class="flex bar"><input id="query" type="search" placeholder="Search name, model, phone or ID" aria-label="Search orders"><button id="today" class="outline" aria-pressed="false">Today</button><select id="filter" aria-label="Filter status"></select><button id="refresh" class="outline">Refresh</button><button data-book>+ New order</button></div>
+<div class="table"><table><thead><tr><th>Order<th>Visit (IST)<th>Customer<th>Two-wheeler<th>Service<th>Technician<th>Estimate<th>Status<th>Action</tr></thead><tbody id="rows"></tbody></table></div></div><p role="alert" id="notice"></p><button id="retry" class="outline" hidden>Retry</button></main>
+
+<script src="/js/shop.js"></script><script src="/js/common.js"></script><script src="/js/staff.js"></script>
+</body></html>
